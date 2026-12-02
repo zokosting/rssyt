@@ -128,5 +128,21 @@ Puedes escucharlo en iVoox, Spotify y Apple Podcast.</description>
       <itunes:duration>2968</itunes:duration>
       <itunes:image href="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/-x3tzSvVUgY.jpg" />
     </item>
+    <item>
+      <title>Haz esto para potenciar tu Atractivo</title>
+      <description>En este video exploramos qué dice la ciencia sobre la belleza. 
+
+Veremos qué cosas nos hacen atractivos a los demás y cómo podemos mejorar este atractivo (y entenderás que no importa solo lo físico).
+
+Apúntate a mi lista gratuita: https://fitnessrevolucionario.com/lista
+
+O sígueme en Instagram: https://www.instagram.com/fitness.revolucionario/</description>
+      <link>https://www.youtube.com/watch?v=yQ1V5TCgBUU</link>
+      <guid isPermaLink="false">yQ1V5TCgBUU</guid>
+      <pubDate>Mon, 09 Nov 2026 18:18:47 +0000</pubDate>
+      <enclosure url="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/yQ1V5TCgBUU.m4a" type="audio/x-m4a" length="4807393" />
+      <itunes:duration>762</itunes:duration>
+      <itunes:image href="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/yQ1V5TCgBUU.jpg" />
+    </item>
   </channel>
 </rss>
