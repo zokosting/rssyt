@@ -173,5 +173,21 @@ Puedes escucharlo en iVoox, Spotify y Apple Podcast.</description>
       <itunes:duration>1996</itunes:duration>
       <itunes:image href="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/fBE506Ssk3c.jpg" />
     </item>
+    <item>
+      <title>La Ciencia de la Siesta: duración, hora, tipo...</title>
+      <description>En este video resumo lo que dice la ciencia sobre la siesta.
+
+Empieza a mejorar tus hábitos ahora con Momentum: https://www.fitnessrevolucionario.com/momentum
+
+Apúntate a mi lista para recibir consejos gratis cada semana: https://fitnessrevolucionario.com/lista
+
+O sígueme en Instagram: https://www.instagram.com/fitness.revolucionario/</description>
+      <link>https://www.youtube.com/watch?v=xZGsWvyrJ4w</link>
+      <guid isPermaLink="false">xZGsWvyrJ4w</guid>
+      <pubDate>Tue, 03 Nov 2026 10:36:25 +0000</pubDate>
+      <enclosure url="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/xZGsWvyrJ4w.m4a" type="audio/x-m4a" length="3512817" />
+      <itunes:duration>559</itunes:duration>
+      <itunes:image href="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/xZGsWvyrJ4w.jpg" />
+    </item>
   </channel>
 </rss>
