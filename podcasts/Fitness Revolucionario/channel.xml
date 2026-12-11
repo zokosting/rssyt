@@ -324,5 +324,23 @@ Puedes escuchar también el episodio en iVoox, Spotify  y Apple Podcast.</des
       <itunes:duration>3253</itunes:duration>
       <itunes:image href="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/1VV9F3uMjkA.jpg" />
     </item>
+    <item>
+      <title>¿Tienes una mente hambrienta? O el Poder de la Curiosidad</title>
+      <description>En este vídeo exploramos la idea de la mente hambrienta: la curiosidad intelectual como tercer gran pilar del aprendizaje, junto a la inteligencia y la disciplina.
+
+Verás cómo reconocerla, por qué puede ayudarte a aprender mejor y envejecer mejor, cómo cultivarla y también su lado menos visible: la soledad epistémica, esa sensación de no encontrar personas con las que compartir ciertas preguntas e ideas.
+
+Mi libro Sabia Mente: https://link.amazon/B0hqFKEJe
+
+Apúntate a mi lista gratuita: https://fitnessrevolucionario.com/lista
+
+O sígueme en Instagram: https://www.instagram.com/fitness.revolucionario/</description>
+      <link>https://www.youtube.com/watch?v=UNxH1Q2YSB0</link>
+      <guid isPermaLink="false">UNxH1Q2YSB0</guid>
+      <pubDate>Sat, 03 Oct 2026 14:26:51 +0000</pubDate>
+      <enclosure url="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/UNxH1Q2YSB0.m4a" type="audio/x-m4a" length="4625155" />
+      <itunes:duration>735</itunes:duration>
+      <itunes:image href="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/UNxH1Q2YSB0.jpg" />
+    </item>
   </channel>
 </rss>
