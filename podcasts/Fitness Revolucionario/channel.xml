@@ -395,5 +395,23 @@ Puedes escuchar también el episodio en iVoox, Spotify  y Apple Podcast.</des
       <itunes:duration>4266</itunes:duration>
       <itunes:image href="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/dAilaIbK9SU.jpg" />
     </item>
+    <item>
+      <title>¿Vivimos una epidemia de cáncer? ¿Por qué aumenta en personas jóvenes?</title>
+      <description>¿Está aumentando realmente el cáncer? Las cifras absolutas pueden engañar: somos más y vivimos más años. Al ajustar por edad, la mortalidad ha disminuido, aunque no en todos los tumores.
+
+En este vídeo explico los avances logrados, el preocupante aumento del cáncer colorrectal en jóvenes, qué factores podrían estar impulsándolo y cómo reducir el riesgo mediante el estilo de vida y el cribado.
+
+Empieza a mejorar tus hábitos ahora con Momentum: https://www.fitnessrevolucionario.com/momentum
+
+Apúntate a mi lista gratuita: https://fitnessrevolucionario.com/lista
+
+O sígueme en Instagram: https://www.instagram.com/fitness.revolucionario/</description>
+      <link>https://www.youtube.com/watch?v=MC2Ar3cAVxE</link>
+      <guid isPermaLink="false">MC2Ar3cAVxE</guid>
+      <pubDate>Fri, 18 Sep 2026 08:45:47 +0000</pubDate>
+      <enclosure url="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/MC2Ar3cAVxE.m4a" type="audio/x-m4a" length="3448003" />
+      <itunes:duration>548</itunes:duration>
+      <itunes:image href="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/MC2Ar3cAVxE.jpg" />
+    </item>
   </channel>
 </rss>
