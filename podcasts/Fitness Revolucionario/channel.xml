@@ -667,5 +667,22 @@ Puedes escuchar también el episodio en iVoox, Spotify  y Apple Podcast.</des
       <itunes:duration>4905</itunes:duration>
       <itunes:image href="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/c9bFb_H58qo.jpg" />
     </item>
+    <item>
+      <title>Bombillas Rojas en Casa y Peligro de la Luz Artificial</title>
+      <description>Durante millones de años tuvimos mucha luz durante el día y casi completa oscuridad por la noche. Hoy vivimos justo al revés: poca luz natural durante el día y demasiada luz artificial cuando llega la noche.
+
+En este vídeo explico cómo la luz artificial nocturna puede alterar nuestro reloj circadiano y dañar nuestra salud.
+
+También veremos por qué la luz roja es una de las mejores opciones para iluminar nuestra casa por la noche. 
+
+Y puedes comprar los productos mencionados de Rekovital con un descuento usando el código FR10:
+https://tiendafitnessrevolucionario.com/collections/recuperacion</description>
+      <link>https://www.youtube.com/watch?v=RsyEZdUivoI</link>
+      <guid isPermaLink="false">RsyEZdUivoI</guid>
+      <pubDate>Thu, 13 Aug 2026 06:59:39 +0000</pubDate>
+      <enclosure url="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/RsyEZdUivoI.m4a" type="audio/x-m4a" length="2488899" />
+      <itunes:duration>393</itunes:duration>
+      <itunes:image href="https://zokosting.github.io/rssyt/podcasts/Fitness Revolucionario/RsyEZdUivoI.jpg" />
+    </item>
   </channel>
 </rss>
