@@ -1880,5 +1880,25 @@ Facebook: https://www.facebook.com/CarneCruda2.0/</description>
       <itunes:duration>3681</itunes:duration>
       <itunes:image href="https://zokosting.github.io/rssyt/podcasts/Carne Cruda/S6TrN7stFWg.jpg" />
     </item>
+    <item>
+      <title>"Cómo se construye el odio" #EditorialCrudo</title>
+      <description>Puedes ver este programa completo aquí: 
+https://youtu.be/nbYEmyXvZg8
+___
+
+Carne Cruda, el programa de radio que tú haces posible. 
+Hazte productor o productora aquí: http://carnecruda.es/hazte_productor/
+
+Nuestras redes sociales:
+Instagram: https://www.instagram.com/carnecruda/ 
+Twitter: https://twitter.com/carnecrudaradio
+Facebook: https://www.facebook.com/CarneCruda2.0/</description>
+      <link>https://www.youtube.com/watch?v=X3cUsrYdntE</link>
+      <guid isPermaLink="false">X3cUsrYdntE</guid>
+      <pubDate>Tue, 15 Sep 2026 11:43:36 +0000</pubDate>
+      <enclosure url="https://zokosting.github.io/rssyt/podcasts/Carne Cruda/X3cUsrYdntE.m4a" type="audio/x-m4a" length="1080618" />
+      <itunes:duration>174</itunes:duration>
+      <itunes:image href="https://zokosting.github.io/rssyt/podcasts/Carne Cruda/X3cUsrYdntE.jpg" />
+    </item>
   </channel>
 </rss>
